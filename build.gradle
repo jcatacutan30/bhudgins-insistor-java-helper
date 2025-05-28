@@ -1,22 +1,19 @@
-
 plugins {
-    id 'java-library'
-	id 'eclipse'
+    id 'java'
 }
 
 repositories {
-    jcenter()
+    mavenCentral()
 }
 
 configurations {
 	extraLibs
 }
 
-
 dependencies {
 
-	compile project(':JLog2')
+	implementation project(':JLog2')
 	extraLibs project(':JLog2')
 
-    configurations.compile.extendsFrom(configurations.extraLibs)
+    configurations.implementation.extendsFrom(configurations.extraLibs)
 }

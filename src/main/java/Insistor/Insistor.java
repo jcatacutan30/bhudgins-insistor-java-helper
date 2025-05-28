@@ -18,6 +18,14 @@ public class Insistor<T> {
 //		this(action, defaultTimeout, defaultMaxRetries, defaultActionName);
 //	}
 
+	
+	/**
+	 * 
+	 * @param action
+	 * @param timeout
+	 * @param maxRetries
+	 * @param name
+	 */
 	public Insistor(InsistAction<T> action, int timeout, int maxRetries, String name) {
 		this.action = action;
 		this.maxRetries = maxRetries;
